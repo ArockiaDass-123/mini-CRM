@@ -1,6 +1,9 @@
-# Mini CRM Assignment
+**live site**: https://mini-crm-eosin-nu.vercel.app
+Use the demo credentials shown on the login page:
+Email: john@example.com
+Password: password123# Mini CRM Assignment
 
-Mini CRM built with the required MERN stack:
+**Mini CRM built with the required MERN stack:**
 
 - Frontend: React, React Router, Axios, TanStack Query, MUI
 - Backend: Node.js, Express, MongoDB, Mongoose
@@ -28,7 +31,7 @@ Mini CRM built with the required MERN stack:
    - `npm run dev --prefix server`
    - `npm run dev --prefix client`
 
-If `MONGODB_URI` is blank, the server starts an in-memory MongoDB and auto-loads demo data when empty.
+
 
 Demo login after seed:
 
