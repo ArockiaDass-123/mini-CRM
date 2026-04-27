@@ -2,6 +2,7 @@
 Use the demo credentials shown on the login page:
 Email: john@example.com
 Password: password123# Mini CRM Assignment
+ https://mini-crm-eosin-nu.vercel.app/login
 
 **Mini CRM built with the required MERN stack:**
 
